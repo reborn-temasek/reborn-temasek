@@ -868,6 +868,36 @@
     background:rgba(255,255,255,.05);color:#eadfc2;font-size:12.5px;font-weight:800;
   }
   .timeline-note{max-width:900px;margin:26px 0 0 238px;color:var(--soft);font-size:14px;line-height:1.7}
+
+  /* Estimated completion timeline — start to 100% */
+  .estimate-panel{margin-top:22px;padding:22px;border:1px solid rgba(242,201,107,.52);border-radius:20px;background:linear-gradient(140deg,rgba(242,201,107,.12),var(--panel) 58%)}
+  .estimate-panel h3{margin:0;color:#fff;font-size:21px;line-height:1.35}
+  .estimate-panel h3 em{color:var(--gold);font-style:normal}
+  .estimate-panel>p{margin:8px 0 0;color:var(--muted);line-height:1.68}
+  .estimate-panel>p strong{color:#fff}
+  .estimate-track{position:relative;height:14px;margin:22px 0 8px;border-radius:999px;background:rgba(255,255,255,.10);overflow:hidden}
+  .estimate-fill{height:100%;width:59%;border-radius:999px;background:linear-gradient(90deg,#e8112d 0%,#ff5a1f 34%,#ffb020 62%,#ffe9a8 100%)}
+  .estimate-scale{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;color:var(--soft);font-size:13px;font-weight:800}
+  .estimate-scale b{color:#fff}
+  .estimate-rows{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+  .estimate-row{display:grid;grid-template-columns:210px minmax(0,1fr) 170px;gap:8px 18px;align-items:start;padding:14px 16px;border:1px solid var(--line-soft);border-radius:16px;background:rgba(255,255,255,.04)}
+  .estimate-row .when{color:var(--gold-2);font-weight:900;line-height:1.45}
+  .estimate-row .when span{display:block;color:var(--soft);font-size:13px;font-weight:800}
+  .estimate-row .what{color:var(--muted);line-height:1.6}
+  .estimate-row .what b{color:#fff}
+  .estimate-row .dur{color:#eadfc2;font-weight:900;text-align:right;line-height:1.45}
+  .estimate-row .dur span{display:block;color:var(--soft);font-size:13px;font-weight:800}
+  .estimate-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+  .estimate-box{padding:16px;border:1px solid var(--line-soft);border-radius:16px;background:rgba(255,255,255,.04)}
+  .estimate-box h4{margin:0 0 8px;color:#fff;font-size:16px}
+  .estimate-box ul{margin:0;padding-left:18px;color:var(--muted);line-height:1.65}
+  .estimate-box li+li{margin-top:5px}
+  @media (max-width:760px){
+    .estimate-panel{padding:18px}
+    .estimate-row{grid-template-columns:1fr;gap:4px}
+    .estimate-row .dur{text-align:left}
+    .estimate-cols{grid-template-columns:1fr}
+  }
   .timeline-note strong{color:var(--gold-2)}
 
   /* Current process — blinking marker */
@@ -2570,13 +2600,51 @@ Your name — say again. Auntie will not forget.</pre>
   <section class="timeline" id="timeline" aria-labelledby="timeline-title">
     <div class="section-head">
       <h2 id="timeline-title">Development <em>timeline</em></h2>
-      <p class="section-intro">From the first prototype to Part One, then region by region until the whole island is complete. All dates are Singapore time.</p>
+      <p class="section-intro">From the first prototype to Part One, then region by region until the whole island is complete — with the estimated start-to-100% dates, durations, assumptions and risks. All dates are Singapore time.</p>
     </div>
 
     <div class="timeline-snapshot" aria-label="Current development status">
       <span class="now-pill"><span class="blink-dot" aria-hidden="true"></span>Now · Current process</span>
       <b>Monday, 28 December 2026</b>
       <span>Forget demo · Core complete first · Maximum speed — doubled, tripled and past triple, nine lanes at once · 1000% focus, cautious speed, high quality · v0.82–v0.99 done internal (foundations, phone, visiting/locks, quality, performance, interiors, transport, NPC, story, GIS, audio, QA 12/12) · v1.00 core candidate · v1.01 leisure &amp; stay + v1.02–v1.13 performance done internal · v1.14 parked / lift building · Verified progress 59% (24 of 41) · Not launch-ready yet</span>
+    </div>
+
+
+    <div class="estimate-panel" aria-label="Estimated completion timeline from start to 100 percent">
+      <h3>Estimated completion — <em>start to 100%</em></h3>
+      <p><strong>Start:</strong> Sunday, 27 December 2026 (Day 1, Singapore time; the exact clock time was not recorded, so durations are counted in days and weeks from that date). <strong>Now:</strong> Monday, 28 December 2026 — Day 2, about 1 day elapsed. <strong>Current verified progress: 59% till Full Singapore complete</strong> (24 of 41 tracked milestones, 41% / 17 milestones to go) and <strong>75% till Part 1 launch</strong> (24 of 32). The percentage counts milestones, not time — the region parts still ahead take the longest, so 59% on Day 2 does not mean the remaining 41% takes days.</p>
+      <div class="estimate-track" role="img" aria-label="Progress bar showing 59 percent verified toward Full Singapore complete"><div class="estimate-fill"></div></div>
+      <div class="estimate-scale"><span><b>0%</b> · 27 Dec 2026 start</span><span><b>59% now</b> · 28 Dec 2026</span><span><b>Part 1 launch</b> · 28 Feb – 21 Mar 2027</span><span><b>100%</b> · Full Singapore · 8 Aug – 24 Oct 2027</span></div>
+      <ol class="estimate-rows">
+        <li class="estimate-row"><div class="when">27 Dec 2026<span>Sunday · Day 1 · done</span></div><div class="what"><b>Start — District 1 prototype.</b> First playable Heartland built the same day.</div><div class="dur">Day 1<span>0 days elapsed</span></div></li>
+        <li class="estimate-row"><div class="when">28 Dec 2026 – 31 Jan 2027<span>in progress now</span></div><div class="what"><b>Phase 1 — Core complete first, no demo.</b> Story, careers, money and housing, NPC memory, communication, driving and law, save system, plus the visual, device-performance and server gates.</div><div class="dur">About 5 weeks<span>35 days from start</span></div></li>
+        <li class="estimate-row"><div class="when">Late Jan – 28 Feb 2027<span>build target 14–28 Feb</span></div><div class="what"><b>Phase 2 — Part 1 Heartland district complete.</b> Detailed interiors, transport, people, places and performance as one complete district.</div><div class="dur">About 3–4 weeks<span>weeks 7–9 from start</span></div></li>
+        <li class="estimate-row"><div class="when">14 Feb – 21 Mar 2027<span>overlaps Phase 2</span></div><div class="what"><b>Phase 3 — Test before launch, QA 10/10.</b> Final 2–3 weeks before the chosen launch day: full game test, device frame rate, crash and bug sweep, final approval. No pass, no launch.</div><div class="dur">2–3 weeks<span>immediately pre-launch</span></div></li>
+        <li class="estimate-row"><div class="when">28 Feb – 21 Mar 2027<span>Sunday to Sunday · launch window</span></div><div class="what"><b>Part 1 launch — the Heartland opens.</b> First public release, Android first, only after QA, the full game test and final approval pass.</div><div class="dur">63–84 days from start<span>9–12 weeks · 62–83 days from now</span></div></li>
+        <li class="estimate-row"><div class="when">Mar – Oct 2027<span>starts the day after Part 1</span></div><div class="what"><b>Phase 4 — Parts 2–7, region by region.</b> Indicative order inside this window: Part 2 Central, Part 3 Heritage, Part 4 East, Part 5 North, Part 6 West, Part 7 Islands — each passing the same quality gate, existing saves kept working. Parts may overlap; exact part dates are set as each gate clears.</div><div class="dur">About 5–7 months<span>from Part 1 launch</span></div></li>
+        <li class="estimate-row"><div class="when">8 Aug – 24 Oct 2027<span>Sunday to Sunday · completion window</span></div><div class="what"><b>100% — Full Singapore complete.</b> All 5 regions and 55 planning areas integrated as one island, full story, economy and transport complete, final whole-game QA passed.</div><div class="dur">224–301 days from start<span>32–43 weeks · about 7&frac12;–10 months</span></div></li>
+      </ol>
+      <div class="estimate-cols">
+        <div class="estimate-box">
+          <h4>Assumptions behind these dates</h4>
+          <ul>
+            <li>Maximum-speed building continues, core complete first, with no demo shortcut.</li>
+            <li>Sculpted photoreal meshes, on-device frame-rate proof and the public server close without major rework.</li>
+            <li>QA 10/10 and final approval pass inside the windows above.</li>
+            <li>Scope stays as locked — no major new systems added mid-phase.</li>
+          </ul>
+        </div>
+        <div class="estimate-box">
+          <h4>Risks that would move a date</h4>
+          <ul>
+            <li>A quality, performance, legal/IP or device gate fails — the date moves, the standard does not drop.</li>
+            <li>Real-phone testing, hosting or store decisions take longer than planned.</li>
+            <li>Region parts are the longest work; their size is why the last 41% takes months, not days.</li>
+            <li>Any other chapter or game keeps its own separate timeline and percentage — it is not counted here and does not slow this one.</li>
+          </ul>
+        </div>
+      </div>
+      <p>These are <strong>estimates, not promises</strong>: the start and current progress are fact, the launch and 100% windows are targets counted from 27 December 2026, and the gates decide the actual day inside each window.</p>
     </div>
 
     <ol class="timeline-diagram">
