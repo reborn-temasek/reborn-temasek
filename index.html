@@ -1502,6 +1502,20 @@
   .verdict-row p strong{color:#fff}
   .v-yes{color:#8ff0c8}.v-no{color:#f0a3a3}.v-maybe{color:var(--gold-2)}
   @media (max-width:680px){.housing-answer{padding:20px 17px}.verdict-row{grid-template-columns:1fr;gap:7px}}
+
+  /* Career income — real Singapore pay */
+  .pay-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+  .pay-field label{display:block;color:#fff;font-weight:900;line-height:1.45}
+  .pay-field label small{display:block;margin-top:3px;color:var(--muted);font-size:13px;font-weight:700;line-height:1.55}
+  .pay-field label output{color:var(--gold-2);font-variant-numeric:tabular-nums}
+  .pay-field input[type="range"]{width:100%;min-height:44px;accent-color:var(--gold);cursor:pointer}
+  .pay-slip{margin-top:18px}
+  .pay-slip .verdict-row{grid-template-columns:190px minmax(0,1fr)}
+  .pay-slip .verdict-row b{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+  @media (max-width:680px){
+    .pay-controls{grid-template-columns:1fr}
+    .pay-slip .verdict-row{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
@@ -1541,7 +1555,7 @@
         <span><i class="state-dot dot-upcoming" aria-hidden="true"></i>Upcoming</span>
         <span><i class="state-dot dot-pending" aria-hidden="true"></i>Pending</span>
       </p>
-      <p class="progress-note">Currently on <strong>Part 1 Heartland core</strong> — v0.81 👕🦦 uniforms &amp; animals done internal, v0.82 🏠 housing rules locked and building, core still completing at maximum speed. Verified progress counts the tracked milestones ticked verified in the <a href="#progress">Progress section below</a> — it moves up as building is tested and verified. <strong>41% to go</strong> till Full Singapore complete. Complete core first, no demo until the core game is completed.</p>
+      <p class="progress-note">Currently on <strong>Part 1 Heartland core</strong> — v0.81 👕🦦 uniforms &amp; animals done internal, v0.82 🏠 housing rules and v0.84 💼 career-income rules locked and building, core still completing at maximum speed. Verified progress counts the tracked milestones ticked verified in the <a href="#progress">Progress section below</a> — it moves up as building is tested and verified. <strong>41% to go</strong> till Full Singapore complete. Complete core first, no demo until the core game is completed.</p>
     </div>
   </div>
 </header>
@@ -1594,6 +1608,7 @@
     <a href="#uniforms">👕 Uniforms · Every school &amp; career</a>
     <a href="#animals">🦦 Animals · Pets · Mandai zoo</a>
     <a href="#housing">🏠 Housing · HDB &amp; private rules</a>
+      <a href="#career-income">💼 Career income · Real Singapore pay</a>
     <a href="#about">About the game</a>
   </nav>
 
@@ -1738,6 +1753,7 @@
       <div class="core-row"><span class="core-ver">v0.80</span><div><h3>💲 Real Singapore pricing — 💲1 = S$1</h3><p>Temasek $ locked at the <strong>same rate as real Singapore</strong>, and everything buyable priced the same as real Singapore — hawker meals to HDB homes, MRT fares to COE — <strong>live-tracked and updated</strong> from real sources, with the price date shown in your in-game phone. <a href="#real-pricing">See how the pricing stays real</a></p></div><span class="core-state">Done internal</span></div>
       <div class="core-row"><span class="core-ver">v0.81</span><div><h3>👕🦦 Uniforms &amp; animals — every school, every career, every creature</h3><p>40 uniforms from preschool to university and across Singapore careers, with fictional crests and hijab options; 48 animal families — wildlife, pets with HDB rules and the Mandai zoo parks — behaving by their nature and by how humans treat them. <a href="#uniforms">See the uniforms</a> · <a href="#animals">Meet the animals</a></p></div><span class="core-state">Done internal</span></div>
       <div class="core-row"><span class="core-ver">v0.82</span><div><h3>🏠 Housing — buy from Part 1, Singapore rules</h3><p>No waiting for Toa Payoh: buy or rent in the unlocked Heartland from launch through the Housing app, HDB branches and agents; HDB Hub Toa Payoh opens with Part 2 Central for showflats, key collection and appeals. <strong>One HDB flat only</strong>, full BTO/resale eligibility, grants, MOP and quotas — and private homes may be multiple, with ABSD, SSD, LTV and TDSR exactly as Singapore. <a href="#housing">Check who can buy what</a></p></div><span class="core-state">Locked · building</span></div>
+      <div class="core-row"><span class="core-ver">v0.84</span><div><h3>💼 Career income — real Singapore pay, no draggy wait</h3><p>Every career pays <strong>the same realistic income as real life Singapore</strong> at 💲1 = S$1 — Progressive Wage floors, the Local Qualifying Salary, overtime, allowances, CPF and itemised payslips — on a structure that never leaves you waiting bored: gig and hawker takings <strong>same game day</strong>, part-time <strong>weekly</strong>, full-time salary <strong>monthly on the last game day</strong>, bonus and AWS yearly where they apply. Foundations first: wage data, contract, roster, payroll, CPF, bank and progression wired as one economy. <a href="#career-income">See how you get paid</a></p></div><span class="core-state">Locked · building</span></div>
       <div class="core-row now"><span class="core-ver">Now</span><div><h3>Part 1 Heartland core completion</h3><p>Building now at maximum speed, all nine lanes together, until the core is complete and the QA gate passes. <a href="#progress">See build progress — 59% verified till Full Singapore complete</a></p></div><span class="core-state">Building now</span></div>
     </div>
     <p class="core-gate"><strong>Where the extra speed goes:</strong> into completeness and quality — more of Singapore, deeper NPCs, seamless interiors, festivals — not into cutting corners. Build-complete can arrive earlier; launch still waits for the gate. <strong>The gate stays fixed:</strong> core complete first → full QA and game test → final approval → only then Part 1 Heartland launches. If a gate fails, the date moves — the standard does not.</p>
@@ -2687,7 +2703,7 @@ Your name — say again. Auntie will not forget.</pre>
         <div class="chapter-number">04</div>
         <div>
           <h3>Work, money and responsibility</h3>
-          <p><strong>💲1 = S$1, locked.</strong> Temasek $ is the same rate as real Singapore, and everything you can buy is priced the same as real Singapore at that time — kopi and hawker meals, MRT fares, rent, salaries, vehicle costs, COE and property — live-tracked and updated from real sources, never a made-up game exchange rate. Build a career from gig work to licensed professional or business owner. On the road, left-hand traffic, ERP, speed limits and demerit points all matter. <a href="#real-pricing">How real Singapore pricing works</a></p>
+          <p><strong>💲1 = S$1, locked.</strong> Temasek $ is the same rate as real Singapore, and everything you can buy is priced the same as real Singapore at that time — kopi and hawker meals, MRT fares, rent, salaries, vehicle costs, COE and property — live-tracked and updated from real sources, never a made-up game exchange rate. Build a career from gig work to licensed professional or business owner. On the road, left-hand traffic, ERP, speed limits and demerit points all matter. <a href="#real-pricing">How real Singapore pricing works</a> · <a href="#career-income">How career income stays real</a></p>
         </div>
       </article>
 
@@ -2774,6 +2790,13 @@ Your name — say again. Auntie will not forget.</pre>
         <div>
           <h3>🏠 Housing — one HDB, private may be many</h3>
           <p>Locked: <strong>you do not wait for Toa Payoh to buy a home.</strong> From Part 1 launch you rent, ballot for BTO, buy resale HDB or buy private in the unlocked Heartland towns through the in-game Housing app, HDB branches and agents; as each new part opens, its towns&rsquo; listings open with it, and HDB Hub in Toa Payoh arrives with Part 2 Central as the showflat, key-collection and appeals home — a destination, never a gate. Singapore&rsquo;s rules decide who may buy: <strong>one HDB flat per household, ever at a time</strong> — citizenship and family nucleus or single-at-35, income ceilings, grants, Ethnic Integration and SPR quotas, 5-year MOP for Standard flats and 10 years for Plus and Prime. Private property is different: <strong>you may own multiple</strong>, and Singapore prices that freedom honestly — ABSD on the second and third home, Seller&rsquo;s Stamp Duty, loan-to-value and TDSR limits, all at 💲1 = S$1. <a href="#housing">The full housing rules and eligibility checker</a></p>
+        </div>
+      </article>
+      <article class="chapter">
+        <div class="chapter-number">16</div>
+        <div>
+          <h3>💼 Career income — same as real Singapore</h3>
+          <p>Locked: <strong>careers in game pay the same realistic income as real life Singapore</strong>, at 💲1 = S$1 — no fantasy salaries, no poverty grind. Every job carries its real wage band and grade ladder, Progressive Wage floors where Singapore sets them, overtime and allowances, CPF on the payslip, and increments, promotion and bonus as you grow. And the pay structure is built so you never feel bored or dragged: <strong>gig, delivery and hawker takings land the same game day, part-time pay weekly, full-time salary monthly on the last game day</strong> (one game month is 30 game days), with your earned-so-far pay visible after every shift. Foundations and structures first — wage data, contract, roster, payroll, CPF, bank and career progression — so the whole economy holds together before the polish. <a href="#career-income">The full pay structure and payslip explorer</a></p>
         </div>
       </article>
     </div>
@@ -7911,6 +7934,108 @@ Your name — say again. Auntie will not forget.</pre>
       <p class="transport-source">How to read this section: housing design is locked for the core build — map parts open towns, Singapore eligibility decides buyers, one HDB flat per household, private ownership multiple with cooling measures. This page explains the system; in game, your HFE letter is the truth for your household. Live with pride. Rise as legend — and earn the front door with your name on it.</p>
     </div>
 
+    <div class="careers" id="career-income">
+      <h3 class="careers-title">💼 Career income — <em>same as real Singapore, paid without the drag</em></h3>
+      <p class="careers-lead">Locked: <strong>careers in game pay the same realistic income as real life Singapore</strong> — at <strong>💲1 = S$1</strong>, on the same scale as the <a href="#real-pricing">real prices</a> you spend it on. A security officer, a hawker assistant, a nurse, a software developer and a stall owner each earn what Singapore really pays for that work, at that grade, with that experience — <strong>basic pay, allowances, overtime, CPF, bonus and progression all included, all shown on an itemised payslip</strong>. No fantasy salary for sweeping a void deck. No poverty grind for honest work. And the structure is built so earning never feels bored or draggy: <strong>money lands at the rhythm your work really pays — same day, weekly, monthly, yearly — and you can always see what you have earned so far.</strong></p>
+
+      <div class="transport-stats" aria-label="Real Singapore career income at a glance">
+        <div class="transport-stat"><b>💲5,000</b><span>Median gross monthly income, full-time residents, excl. employer CPF (2025)</span></div>
+        <div class="transport-stat"><b>💲5,775</b><span>The same median incl. employer CPF — the headline figure</span></div>
+        <div class="transport-stat"><b>💲1,800</b><span>Local Qualifying Salary floor from Jul 2026 · 💲10.50/hr part-time</span></div>
+        <div class="transport-stat"><b>1.5&times;</b><span>Overtime rate for eligible workers, as Singapore law sets it</span></div>
+        <div class="transport-stat"><b>37%</b><span>CPF to age 55 · 20% you + 17% employer, wages capped at 💲8,000</span></div>
+      </div>
+
+      <div class="housing-answer">
+        <b>Real pay. <em>Real rhythm.</em> Never a draggy wait.</b>
+        <p>Singapore pays different work at different speeds, and Temasek keeps that structure — then tunes it so you are never stuck watching a calendar. <strong>Starter and gig work pays the same game day</strong>, so your first session already earns. <strong>Part-time and hourly work pays weekly.</strong> <strong>Full-time salary pays monthly, on the last game day</strong> — one game month is 30 game days — with overtime and allowances on the same payslip, faster than the legal deadline. <strong>Bonus, AWS and PWM bonus land yearly</strong> where your career carries them. Between paydays your phone shows your <strong>earned-so-far pay and payday countdown</strong> after every shift, and rent and bills fall due after payday, not before it.</p>
+      </div>
+
+      <h4>When your money lands, <em>by the work you choose</em></h4>
+      <div class="day-clock" aria-label="Payday rhythm by type of work">
+        <div class="clock-row"><span class="clock-time">Same day</span><p><b>Gig, delivery, platform and hawker or business takings.</b> Finish the shift or close the stall and the day&rsquo;s earnings are yours that game day — delivery and ride-hailing fares after platform fees, stall takings after the day&rsquo;s costs. Platform CPF is deducted as you earn and submitted monthly, as Singapore now requires. This is how a new life in a rented room starts earning from day one.</p></div>
+        <div class="clock-row"><span class="clock-time">Weekly</span><p><b>Part-time, hourly and casual roster work.</b> Retail weekends, F&amp;B shifts, event crew, relief security — hours are tallied through the week and paid weekly, so students and second-job earners feel progress every few game days, not once a month.</p></div>
+        <div class="clock-row"><span class="clock-time">Monthly</span><p><b>Full-time salary, on the last game day.</b> One game month is <strong>30 game days</strong>. Basic pay, fixed allowances, shift allowance, overtime and commission arrive together by GIRO with an <strong>itemised payslip</strong> — inside Singapore&rsquo;s legal window (salary within 7 days after the salary period, overtime within 14), never slower than real life. CPF is deducted and your employer&rsquo;s share added the same month.</p></div>
+        <div class="clock-row"><span class="clock-time">Yearly</span><p><b>Bonus, AWS, PWM bonus and increments.</b> Annual Wage Supplement and performance bonus where your contract carries them, the Progressive Wage bonus in covered sectors, and your yearly increment and promotion review — the month Singaporeans plan weddings, renovations and holidays around.</p></div>
+      </div>
+
+      <h4>Try a payslip, <em>real Singapore figures</em></h4>
+      <p class="transport-note">Pick a career at its real December 2026 floor — or the national median — then add overtime and extra allowances. The maths is Singapore&rsquo;s: overtime at <strong>1.5&times;</strong> the hourly basic rate (44-hour week), employee CPF <strong>20%</strong> and employer CPF <strong>17%</strong> for age 55 and below, on ordinary wages capped at <strong>💲8,000</strong>. Take-home is shown before income tax and other deductions, which your in-game payslip itemises line by line.</p>
+      <div class="rp-stage">
+        <h5 id="pay-title">Outsourced security officer — 💲3,090 basic floor</h5>
+        <p id="pay-note">Progressive Wage Model floor for a full-time outsourced security officer in 2026, before overtime and allowances. Senior officer, supervisor and senior supervisor rungs step up from here — training and grade, not grind.</p>
+        <p class="checker-label">Career<small>Entry floors are minimums — employers in game compete above them, as they do in Singapore.</small></p>
+        <div class="fold-choices" role="group" aria-label="Choose a career">
+          <button type="button" data-pay-career="cleaner" aria-pressed="false">🧹 General cleaner<small>PWM basic floor · 💲2,080</small></button>
+          <button type="button" data-pay-career="food" aria-pressed="false">🍜 Food stall assistant<small>PWM gross floor · 💲2,220</small></button>
+          <button type="button" data-pay-career="retail" aria-pressed="false">🛍️ Retail assistant<small>PWM gross floor · 💲2,435</small></button>
+          <button type="button" data-pay-career="security" aria-pressed="true">🛡️ Security officer, outsourced<small>PWM basic floor · 💲3,090</small></button>
+          <button type="button" data-pay-career="inhouse" aria-pressed="false">🏢 Security officer, in-house<small>PWM gross floor · 💲2,475</small></button>
+          <button type="button" data-pay-career="median" aria-pressed="false">🇸🇬 Median full-time resident<small>Gross, excl. employer CPF · 💲5,000</small></button>
+        </div>
+        <div class="pay-controls">
+          <div class="pay-field">
+            <label for="pay-ot">Overtime this month · <output id="pay-ot-out" for="pay-ot">0 hours</output><small>Paid at 1.5&times; where your contract and the Employment Act provide it. Eligible overtime is capped at 72 hours a month in real life — and so it is here.</small></label>
+            <input id="pay-ot" type="range" aria-label="Overtime hours this month" min="0" max="72" step="1" value="0">
+          </div>
+          <div class="pay-field">
+            <label for="pay-allow">Extra allowances · <output id="pay-allow-out" for="pay-allow">💲0</output><small>Shift, transport, meal, site or responsibility allowances beyond the floor — the lines that make two payslips at the same basic pay tell different stories.</small></label>
+            <input id="pay-allow" type="range" aria-label="Extra allowances in Temasek Dollars" min="0" max="1000" step="50" value="0">
+          </div>
+        </div>
+        <div class="verdict-rows pay-slip" aria-live="polite">
+          <div class="verdict-row"><b>Gross pay<span class="v-yes" id="pay-gross">💲3,090</span></b><p id="pay-gross-note">Basic 💲3,090 + overtime 💲0 + allowances 💲0, for one game month of 30 game days.</p></div>
+          <div class="verdict-row"><b>Take-home<span class="v-yes" id="pay-home">💲2,472</span></b><p id="pay-home-note">After your 20% CPF of 💲618 — before income tax and any other itemised deductions. This is the GIRO that lands on the last game day.</p></div>
+          <div class="verdict-row"><b>CPF this month<span class="v-maybe" id="pay-cpf">💲1,143</span></b><p id="pay-cpf-note">Your 💲618 plus your employer&rsquo;s 17% of 💲525, into Ordinary, Special and MediSave — the flat, the hospital bill and retirement, growing quietly.</p></div>
+          <div class="verdict-row"><b>Payday<span class="v-maybe" id="pay-when">Last game day</span></b><p id="pay-when-note">Monthly salary with overtime and allowances on one itemised payslip. Earned-so-far pay is visible in your phone after every shift — no blind waiting.</p></div>
+        </div>
+        <p class="rp-note"><strong>Floors are the floor, not the ceiling.</strong> Every figure above is a real Singapore minimum or median as researched in December 2026. In game, employers offer market bands above the floor, and your pay rises with grade, licence, skill, reputation and promotion — the same levers as real life.</p>
+      </div>
+
+      <h4>What real Singapore pays, <em>December 2026</em></h4>
+      <div class="career-grid">
+        <article class="career"><h5>🧹 Cleaning, landscape &amp; waste</h5><span class="career-time">PWM basic floors · from 💲2,080</span><p>General cleaner <strong>💲2,080</strong> basic, landscape worker <strong>💲2,095</strong>, with supervisor rungs, a PWM bonus of at least two weeks&rsquo; basic wages a year in cleaning, and scheduled rises already set to 2028. The game follows the same ladder on the same dates.</p></article>
+        <article class="career"><h5>🍜 Food services &amp; retail</h5><span class="career-time">PWM gross floors · 💲2,220 / 💲2,435</span><p>Food or drink stall assistant <strong>💲2,220</strong> gross, waiter and kitchen assistant <strong>💲2,320</strong>, cook <strong>💲2,520</strong>; retail assistant or cashier <strong>💲2,435</strong> gross, senior cashier <strong>💲2,680</strong>. Service charge, tips and commission sit on top where the outlet really pays them.</p></article>
+        <article class="career"><h5>🛡️ Security &amp; auxiliary police</h5><span class="career-time">PWM floors · 💲2,475 in-house / 💲3,090 outsourced</span><p>Outsourced security officer <strong>💲3,090</strong> basic in 2026, rising to <strong>💲3,310</strong> in 2027 and <strong>💲3,530</strong> in 2028; senior officer, supervisor and senior supervisor step up to <strong>💲3,990</strong>. Shift patterns, site allowances and rank decide the real payslip — see <a href="#security">Security &amp; Auxiliary Police</a>.</p></article>
+        <article class="career"><h5>🇸🇬 The national middle</h5><span class="career-time">Median 💲5,000 excl. employer CPF · 2025</span><p>Half of full-time employed residents earned above <strong>💲5,000</strong> gross a month excluding employer CPF in 2025 — <strong>💲5,775</strong> including it — and the 20th percentile stood at <strong>💲3,164</strong> including employer CPF. Career bands in Temasek are anchored to these real points, so a mid-career professional life budgets like a Singaporean one.</p></article>
+        <article class="career"><h5>🎓 Professional &amp; licensed careers</h5><span class="career-time">Market bands · qualification &amp; licence gated</span><p>Nurses, teachers, engineers, developers, accountants, pilots, doctors — paid on researched Singapore occupational bands that rise with qualification, licence, seniority and scarcity. The road in is real too: study, practicum, registration, then the grade ladder. No degree, no shortcut; Gold never buys a licence.</p></article>
+        <article class="career"><h5>🏪 Business, hawker &amp; gig income</h5><span class="career-time">Net, not gross · honest maths</span><p>Your stall, shop or platform work earns what Singapore really nets: takings minus rent, ingredients, wages, CPF, licences, fuel, maintenance and platform fees — good months, slow months and festival spikes included. See <a href="#business">own business &amp; gig work</a> and <a href="#food">the hawker heart</a>.</p></article>
+      </div>
+
+      <h4>The whole package, <em>line by line</em></h4>
+      <div class="timing-rules">
+        <article class="timing-rule"><h5>Basic, gross and allowances</h5><p>Contracts state <strong>basic pay</strong> honestly, and the payslip separates fixed allowances — shift, night, transport, meal, site — from overtime and commission. Where a Progressive Wage floor is set in gross terms, the game checks gross; where basic, it checks basic. No relabelling to dodge a floor.</p></article>
+        <article class="timing-rule"><h5>Overtime, rest days &amp; holidays</h5><p>Eligible overtime pays <strong>at least 1.5&times;</strong> the hourly basic rate, rest-day and public-holiday work carries its own real rates, breaks and the <strong>72-hour monthly overtime cap</strong> apply, and fatigue is real. Extra income is a choice with consequences for health, family and reputation — never free money.</p></article>
+        <article class="timing-rule"><h5>CPF, tax and deductions</h5><p>Employee CPF <strong>20%</strong> and employer <strong>17%</strong> to age 55, on ordinary wages capped at <strong>💲8,000</strong>, stepping down by age band as Singapore sets it; income tax assessed yearly and payable by monthly GIRO; every deduction itemised. What you see on the payslip is what the bank, CPF and IRAS see.</p></article>
+        <article class="timing-rule"><h5>Leave, medical &amp; protection</h5><p>Annual leave, sick leave, public holidays, maternity and paternity leave, workplace injury cover and platform-worker protections follow Singapore&rsquo;s real entitlements for the job. A good employer in game is good the Singapore way — and a bad one can be reported, as in real life.</p></article>
+        <article class="timing-rule"><h5>Progression, not grind</h5><p>Pay rises by <strong>training, licence, grade, promotion, increment and job moves</strong> — WSQ courses, PWM training rungs, supervisor tracks, specialist allowances. Repeating the same shift builds savings and reputation; it never farms a level. Skill and trust open the next band.</p></article>
+        <article class="timing-rule"><h5>Same grade, same pay</h5><p>Every career table applies equally — <strong>same job, same grade, same band</strong>, whatever your character&rsquo;s gender, ethnicity or faith, and NPC colleagues are paid from the same tables you are. Negotiation, scarcity and performance move offers; identity never does.</p></article>
+      </div>
+
+      <h4>Structured so you never feel bored, <em>never draggy</em></h4>
+      <div class="timing-rules">
+        <article class="timing-rule"><h5>Earn in your first session</h5><p>Starter gigs, casual shifts and stall help pay <strong>the same game day</strong>, and your rented room, first meals and transport are priced so honest starter work covers them. Nobody waits a game month to afford kopi.</p></article>
+        <article class="timing-rule"><h5>Always see it growing</h5><p>After every shift your phone shows <strong>earned-so-far pay, overtime tally, CPF estimate and payday countdown</strong>. Monthly salary is a rhythm you can plan around — not a black box you endure.</p></article>
+        <article class="timing-rule"><h5>Shifts are scenes, not standing</h5><p>A shift plays as its real moments — handover, rush hour, incidents, breaks, colleagues, customers — at the game&rsquo;s <strong>1:10 clock</strong>. Sleep, rest days, leave and roster swaps move time with purpose. You live the work; you never watch a timer.</p></article>
+        <article class="timing-rule"><h5>Expenses follow payday</h5><p>Rent, conservancy, utilities, loan instalments and school fees fall due <strong>after</strong> the salary they depend on, with the same grace and reminders as Singapore. Budgeting is the game; a debt spiral from calendar bad luck is not.</p></article>
+        <article class="timing-rule"><h5>More than one honest lane</h5><p>Main job plus legal side gig, weekend stall, freelance skill or small business — combined the way Singaporeans really combine them, with <strong>rest, fatigue and employer rules</strong> respected. Faster goals, honestly earned.</p></article>
+        <article class="timing-rule"><h5>Gold never buys a salary</h5><p>🪙 Gold buys premium style and optional Temasek Dollar packages; it <strong>never buys a grade, licence, promotion, reputation or payslip</strong>. Career income is earned in the life, at Singapore&rsquo;s real rates, by everyone on the same terms.</p></article>
+      </div>
+
+      <h4>Foundations first, <em>the structure under every paycheck</em></h4>
+      <p class="transport-note">The game is built foundations-and-structures first — core systems, economy, housing, vehicles, careers, transport, NPCs, story and QA wired together before polish — and career income is one of those foundations, not a number pasted on a job menu:</p>
+      <div class="timing-rules">
+        <article class="timing-rule"><h5>1 · Wage data</h5><p>Researched Singapore wage bands, Progressive Wage schedules, the Local Qualifying Salary and occupational medians, <strong>live-tracked with source and date</strong> in your phone, like <a href="#real-pricing">real pricing</a>. When Singapore moves a floor, Temasek moves it.</p></article>
+        <article class="timing-rule"><h5>2 · Contract &amp; roster</h5><p>Key Employment Terms before you start: job, grade, hours, rest days, pay rhythm, overtime terms, leave. Rosters, shift swaps and attendance feed payroll — the hours you really worked are the hours you are paid for.</p></article>
+        <article class="timing-rule"><h5>3 · Payroll &amp; CPF</h5><p>One payroll engine for player and NPCs: basic, allowances, overtime, commission, bonus, CPF by age band and ceiling, tax and itemised deductions. Employers carry the same cost, so a business that cannot pay wages cannot pretend to.</p></article>
+        <article class="timing-rule"><h5>4 · Bank &amp; payslip</h5><p>Salary by GIRO, gig earnings by PayNow, itemised payslip in your phone, CPF balances in Ordinary, Special and MediSave. See <a href="#banking">banking &amp; finance</a> — the paycheck, the flat and retirement are one plan.</p></article>
+        <article class="timing-rule"><h5>5 · Career progression</h5><p>Training, licences, grades, promotion boards, increments and job market moves — the ladder every career section on this page climbs, from <a href="#careers">daily timing</a> to <a href="#education">education</a> to <a href="#business">your own business</a>.</p></article>
+        <article class="timing-rule"><h5>6 · The economy loop</h5><p>Income meets real prices: food, transport, rent, <a href="#housing">housing</a>, vehicles with COE, family and festivals. Earn like Singapore, spend like Singapore, rise like Singapore — that loop is the game&rsquo;s heartbeat.</p></article>
+      </div>
+
+      <p class="transport-source">Income research reference: Ministry of Manpower — <a href="https://www.mom.gov.sg/newsroom/press-releases/2025/1128-labour-force-in-singapore-advance-release-2025">Labour Force in Singapore Advance Release 2025</a> (median 💲5,775 incl. employer CPF, 20th percentile 💲3,164) and <a href="https://www.mom.gov.sg/newsroom/press-releases/2026/1127-labour-force-in-singapore-advance-release-2026">Advance Release 2026</a>; <a href="https://www.mom.gov.sg/employment-practices/progressive-wage-model/what-is-pwm">what the Progressive Wage Model is</a> and the <a href="https://www.mom.gov.sg/employment-practices/progressive-wage-model/security-sector">security sector wage schedule</a>; MOM Workright <a href="https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws.pdf">guide to employment laws</a> (salary within 7 days, overtime within 14, itemised payslips); CPF Board — <a href="https://www.cpf.gov.sg/member/cpf-overview">CPF overview and contribution rates</a>. Floors and rates reflect Singapore as researched in December 2026 and update in game as Singapore updates them. How to read this section: career-income design is locked for the core build — real Singapore pay, real pay rhythm, structured never to drag. Live with pride. Rise as legend — and watch the payslip prove it.</p>
+    </div>
+
     <div class="closing">
       <p>One rented room. One island. One life to build.</p>
       <span>Singapore as it really is, people who remember you, and a legend earned the kampong way.</span>
@@ -9173,6 +9298,66 @@ document.querySelectorAll('.careers .life-search').forEach(function (input) {
       });
     });
   });
+  show();
+})();
+</script>
+<script>
+(function () {
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-pay-career]'));
+  var ot = document.getElementById('pay-ot');
+  var allow = document.getElementById('pay-allow');
+  var title = document.getElementById('pay-title');
+  if (!buttons.length || !ot || !allow || !title) return;
+  var careers = {
+    cleaner: { name: 'General cleaner', pay: 2080, kind: 'basic floor', note: 'Progressive Wage Model basic floor for a full-time general or indoor cleaner from July 2026, plus a PWM bonus of at least two weeks\u2019 basic wages a year. Outdoor, healthcare and restroom cleaners and supervisors step up from here.' },
+    food: { name: 'Food stall assistant', pay: 2220, kind: 'gross floor', note: 'Progressive Wage Model gross floor for a full-time food or drink stall assistant from July 2026, excluding overtime. Waiter, kitchen assistant and cook rungs step up from here; tips and service charge sit on top where the outlet pays them.' },
+    retail: { name: 'Retail assistant', pay: 2435, kind: 'gross floor', note: 'Progressive Wage Model gross floor for a full-time retail assistant or cashier from September 2026, excluding overtime. Senior cashier and assistant supervisor rungs step up from here; commission sits on top where the store pays it.' },
+    security: { name: 'Outsourced security officer', pay: 3090, kind: 'basic floor', note: 'Progressive Wage Model floor for a full-time outsourced security officer in 2026, before overtime and allowances. Senior officer, supervisor and senior supervisor rungs step up from here \u2014 training and grade, not grind.' },
+    inhouse: { name: 'In-house security officer', pay: 2475, kind: 'gross floor', note: 'Progressive Wage Model gross floor for a full-time in-house security officer in 2026, excluding overtime. Senior officer and supervisor rungs step up from here, on the same published schedule to 2028.' },
+    median: { name: 'Median full-time resident', pay: 5000, kind: 'gross, excl. employer CPF', note: 'The national middle in 2025: half of full-time employed residents earned above this gross figure excluding employer CPF \u2014 \uD83D\uDCB25,775 including it. Career bands in Temasek are anchored to real points like this one.' }
+  };
+  var active = 'security';
+  function money(n) {
+    return '\uD83D\uDCB2' + Math.round(n).toLocaleString('en-SG');
+  }
+  function show() {
+    var c = careers[active];
+    var otHours = Number(ot.value);
+    var allowances = Number(allow.value);
+    var hourly = c.pay * 12 / (52 * 44);
+    var otPay = hourly * 1.5 * otHours;
+    var gross = c.pay + otPay + allowances;
+    var cpfWage = Math.min(gross, 8000);
+    var employee = cpfWage * 0.20;
+    var employer = cpfWage * 0.17;
+    title.textContent = c.name + ' \u2014 ' + money(c.pay) + ' ' + c.kind;
+    document.getElementById('pay-note').textContent = c.note;
+    document.getElementById('pay-ot-out').textContent = otHours + (otHours === 1 ? ' hour' : ' hours');
+    document.getElementById('pay-allow-out').textContent = money(allowances);
+    document.getElementById('pay-gross').textContent = money(gross);
+    document.getElementById('pay-gross-note').textContent =
+      'Pay ' + money(c.pay) + ' + overtime ' + money(otPay) + ' (' + otHours + 'h at 1.5\u00D7 ' + money(hourly) + '/h) + allowances ' + money(allowances) + ', for one game month of 30 game days.';
+    document.getElementById('pay-home').textContent = money(gross - employee);
+    document.getElementById('pay-home-note').textContent =
+      'After your 20% CPF of ' + money(employee) + ' \u2014 before income tax and any other itemised deductions. This is the GIRO that lands on the last game day.';
+    document.getElementById('pay-cpf').textContent = money(employee + employer);
+    document.getElementById('pay-cpf-note').textContent =
+      'Your ' + money(employee) + ' plus your employer\u2019s 17% of ' + money(employer) +
+      (gross > 8000 ? ', on ordinary wages capped at \uD83D\uDCB28,000' : '') +
+      ', into Ordinary, Special and MediSave \u2014 the flat, the hospital bill and retirement, growing quietly.';
+    document.getElementById('pay-when').textContent = 'Last game day';
+    document.getElementById('pay-when-note').textContent =
+      'Monthly salary with overtime and allowances on one itemised payslip. Earned-so-far pay is visible in your phone after every shift \u2014 no blind waiting.';
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      active = b.getAttribute('data-pay-career');
+      buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      show();
+    });
+  });
+  ot.addEventListener('input', show);
+  allow.addEventListener('input', show);
   show();
 })();
 </script>
