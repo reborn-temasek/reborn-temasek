@@ -159,8 +159,8 @@
   .progress-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
   .progress-group{padding:20px;border:1px solid var(--line-soft);border-radius:18px;background:var(--panel)}
   .progress-group.wide{grid-column:1/-1}
-  .progress-group h3{display:flex;align-items:center;gap:10px;margin:0;color:#fff;font-size:17px;line-height:1.4}
-  .progress-group h3 small{margin-left:auto;color:var(--soft);font-size:12.5px;font-weight:900;white-space:nowrap}
+  .progress-group h3{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0;color:#fff;font-size:17px;line-height:1.4}
+  .progress-group h3 small{margin-left:auto;color:var(--soft);font-size:12.5px;font-weight:900}
   .progress-list{margin:14px 0 0;padding:0;list-style:none}
   .progress-list li{display:flex;gap:11px;align-items:flex-start;padding:7px 0;color:#e9dcbc;font-size:14.5px;font-weight:700;line-height:1.55}
   .progress-list li+li{border-top:1px solid rgba(255,255,255,.06)}
@@ -190,6 +190,7 @@
   .page-nav a:hover{border-color:var(--gold);background:var(--panel-2)}
 
   section{scroll-margin-top:24px}
+  #visit-lock,#naming,#phone-apps{scroll-margin-top:24px}
   .section{padding-top:58px}
   .section-head{max-width:820px}
   h2{
@@ -1540,7 +1541,7 @@
     </div>
 
     <div class="progress-alert" aria-label="Build progression alert">
-      <p class="progress-pill"><span class="pulse-dot" aria-hidden="true"></span><span>Now building · 28 Dec 2026 · Part 1 Heartland core · Verified progress 59% (24 of 41)</span></p>
+      <p class="progress-pill"><span class="pulse-dot" aria-hidden="true"></span><span>1000% focus · 28 Dec 2026 · v1.00 core candidate internal · Verified progress 59% (24 of 41) · No launch claim</span></p>
       <div class="progress-bar" role="progressbar" aria-valuenow="59" aria-valuemin="0" aria-valuemax="100" aria-label="Verified progress till Full Singapore complete: 59 percent, 24 of 41 tracked milestones"><span class="progress-fill"></span></div>
       <p class="progress-bands" aria-label="Progress colours">
         <span class="band-red">0–25% Starting · red</span>
@@ -1550,12 +1551,12 @@
       </p>
       <p class="progress-states" aria-label="Milestone states">
         <span><i class="state-dot dot-done" aria-hidden="true"></i>Done · Verified</span>
-        <span><i class="state-dot dot-now" aria-hidden="true"></i>Now building · In progress</span>
+        <span><i class="state-dot dot-now" aria-hidden="true"></i>Now verifying · In progress</span>
         <span><i class="state-dot dot-launch" aria-hidden="true"></i>Next · Launch</span>
         <span><i class="state-dot dot-upcoming" aria-hidden="true"></i>Upcoming</span>
         <span><i class="state-dot dot-pending" aria-hidden="true"></i>Pending</span>
       </p>
-      <p class="progress-note">Currently on <strong>Part 1 Heartland core</strong> — v0.81 👕🦦 uniforms &amp; animals done internal, v0.82 🏠 housing rules and v0.84 💼 career-income rules locked and building, core still completing at maximum speed. Verified progress counts the tracked milestones ticked verified in the <a href="#progress">Progress section below</a> — it moves up as building is tested and verified. <strong>41% to go</strong> till Full Singapore complete. Complete core first, no demo until the core game is completed.</p>
+      <p class="progress-note"><strong>1000% all-out focus on REBORN — speed up, cautious and careful, high-quality standard.</strong> Foundations, phone, visiting/lock/break-in, quality, performance, interiors, transport, NPC, story, GIS, audio and QA batches are done internal through <strong>v0.99 (QA 12/12 gates)</strong>; <strong>v1.00 core candidate</strong> is the current internal build — <strong>not a launch</strong>. <a href="#visit-lock">Visiting &amp; locks</a> · <a href="#naming">Part / Chapter / Episode naming</a>. Verified progress counts the tracked milestones ticked verified in the <a href="#progress">Progress section below</a> — it moves up as building is tested and verified. <strong>41% to go</strong> till Full Singapore complete. Complete core first, no demo until the core game is completed.</p>
     </div>
   </div>
 </header>
@@ -1610,6 +1611,8 @@
     <a href="#housing">🏠 Housing · HDB &amp; private rules</a>
       <a href="#career-income">💼 Career income · Real Singapore pay</a>
     <a href="#locked-foundations">🔒 Locked all in · Foundations, giving &amp; buttons</a>
+    <a href="#visit-lock">🚪 Visiting · Locks · Break-in freedom</a>
+    <a href="#naming">🌏 Part · Chapter · Episode · Future expansion</a>
     <a href="#about">About the game</a>
   </nav>
 
@@ -1632,7 +1635,7 @@
       </div>
       <div class="progress-total">
         <b>Part 1</b>
-        <span><strong>Currently building: Part 1 Heartland core</strong> — nine lanes at maximum speed · latest verified <strong>v0.81 👕🦦 uniforms &amp; animals</strong> · 28 Dec 2026</span>
+        <span><strong>Currently verifying: v1.00 core candidate (internal)</strong> — 1000% focus, faster but cautious · latest batch <strong>v0.99 QA 12/12 gates</strong> · 28 Dec 2026 · no launch claim</span>
       </div>
     </div>
 
@@ -1668,9 +1671,13 @@
       </div>
 
       <div class="progress-group">
-        <h3><i class="state-dot dot-now" aria-hidden="true"></i>Now building · In progress<small>1 milestone</small></h3>
+        <h3><i class="state-dot dot-now" aria-hidden="true"></i>Now verifying<small>1 milestone</small></h3>
         <ul class="progress-list">
-          <li><i class="state-dot dot-now" aria-hidden="true"></i><span><b>Part 1 Heartland core completion</b> — all nine lanes together: world, interiors, systems, story, visuals, audio, multiplayer, festivals and QA. This is the part being built right now.</span></li>
+          <li><i class="state-dot dot-now" aria-hidden="true"></i><span><b>v1.00 core candidate — internal verification</b> — all nine lanes together. Core candidate does not mean launch: sculpted photoreal meshes, on-device frame-rate proof, public server and final approval remain the gates.</span></li>
+          <li><i class="state-dot dot-done" aria-hidden="true"></i><span><b>v0.82–v0.89</b> — Housing, career income, all life foundations, non-money heart and 16-app phone, tested batch by batch</span></li>
+          <li><i class="state-dot dot-done" aria-hidden="true"></i><span><b>v0.90</b> — Context buttons + visiting, guest rules, locks and break-in freedom with consequences</span></li>
+          <li><i class="state-dot dot-done" aria-hidden="true"></i><span><b>v0.91–v0.95</b> — Quality assets, performance (draw proxy −17%), 9 enterable interiors, transport timetable/boarding, NPC dialogue/voice/nav/memory</span></li>
+          <li><i class="state-dot dot-done" aria-hidden="true"></i><span><b>v0.96–v0.99</b> — 60 story chapters + 50 microstories, Part 1 GIS placement/streaming, audio, QA 12/12 gates</span></li>
         </ul>
       </div>
 
@@ -1716,7 +1723,7 @@
         <button type="button" data-speed="three" aria-pressed="false"><b>3&times;</b><small>Tripled — story, visuals and QA join in</small></button>
         <button type="button" data-speed="max" aria-pressed="true"><b>MAX</b><small>Past triple — all nine lanes, overlapping QA</small></button>
       </div>
-      <p class="speed-out" id="speed-out" aria-live="polite"><b>MAX — building now.</b> All <strong>nine lanes run together</strong> and the next version starts before the previous one finishes testing, so QA overlaps building instead of blocking it. That is how the internal build reached <strong>v0.81 done, Part 1 Heartland core building</strong> on day two — and why the honest gaps (sculpted photoreal meshes, on-device frame-rate proof, public server) stay named instead of hidden.</p>
+      <p class="speed-out" id="speed-out" aria-live="polite"><b>MAX — building now.</b> All <strong>nine lanes run together</strong> and the next version starts before the previous one finishes testing, so QA overlaps building instead of blocking it. That is how the internal build reached <strong>v0.99 QA 12/12 done, v1.00 core candidate verifying internal</strong> on day two — and why the honest gaps (sculpted photoreal meshes, on-device frame-rate proof, public server) stay named instead of hidden.</p>
       <div class="lane-grid" aria-label="The nine parallel build lanes">
         <div class="lane"><h3><span>1</span>World &amp; exact placement</h3><p>All five regions, 55 planning areas, GIS placement and chunk streaming.</p></div>
         <div class="lane"><h3><span>2</span>Seamless interiors</h3><p>Walk-in HDB flats, hawker stalls, malls, schools and clinics — no teleport, no loading screen.</p></div>
@@ -1753,10 +1760,15 @@
       <div class="core-row"><span class="core-ver">v0.79</span><div><h3>🏙️ Vertical city — exits, underground, rooftops, expressways</h3><p>Singapore in layers, <strong>B2 to rooftop with no teleport</strong> — every MRT exit letter, underground concourse, linkway and basement, HDB and mall rooftops and sky gardens, and the expressways above and below: flyovers, viaducts, interchanges, slip roads and tunnels. <a href="#vertical-city">Ride the levels</a></p></div><span class="core-state">Done internal</span></div>
       <div class="core-row"><span class="core-ver">v0.80</span><div><h3>💲 Real Singapore pricing — 💲1 = S$1</h3><p>Temasek $ locked at the <strong>same rate as real Singapore</strong>, and everything buyable priced the same as real Singapore — hawker meals to HDB homes, MRT fares to COE — <strong>live-tracked and updated</strong> from real sources, with the price date shown in your in-game phone. <a href="#real-pricing">See how the pricing stays real</a></p></div><span class="core-state">Done internal</span></div>
       <div class="core-row"><span class="core-ver">v0.81</span><div><h3>👕🦦 Uniforms &amp; animals — every school, every career, every creature</h3><p>40 uniforms from preschool to university and across Singapore careers, with fictional crests and hijab options; 48 animal families — wildlife, pets with HDB rules and the Mandai zoo parks — behaving by their nature and by how humans treat them. <a href="#uniforms">See the uniforms</a> · <a href="#animals">Meet the animals</a></p></div><span class="core-state">Done internal</span></div>
-      <div class="core-row"><span class="core-ver">v0.82</span><div><h3>🏠 Housing — buy from Part 1, Singapore rules</h3><p>No waiting for Toa Payoh: buy or rent in the unlocked Heartland from launch through the Housing app, HDB branches and agents; HDB Hub Toa Payoh opens with Part 2 Central for showflats, key collection and appeals. <strong>One HDB flat only</strong>, full BTO/resale eligibility, grants, MOP and quotas — and private homes may be multiple, with ABSD, SSD, LTV and TDSR exactly as Singapore. <a href="#housing">Check who can buy what</a></p></div><span class="core-state">Locked · building</span></div>
-      <div class="core-row"><span class="core-ver">v0.84</span><div><h3>💼 Career income — real Singapore pay, no draggy wait</h3><p>Every career pays <strong>the same realistic income as real life Singapore</strong> at 💲1 = S$1 — Progressive Wage floors, the Local Qualifying Salary, overtime, allowances, CPF and itemised payslips — on a structure that never leaves you waiting bored: gig and hawker takings <strong>same game day</strong>, part-time <strong>weekly</strong>, full-time salary <strong>monthly on the last game day</strong>, bonus and AWS yearly where they apply. Foundations first: wage data, contract, roster, payroll, CPF, bank and progression wired as one economy. <a href="#career-income">See how you get paid</a></p></div><span class="core-state">Locked · building</span></div>
-      <div class="core-row"><span class="core-ver">v0.85–0.86</span><div><h3>🔒 Locked all in — foundations, giving &amp; context buttons</h3><p>Everything discussed is locked into the core build: <strong>foundations and structures first</strong> (education, healthcare, family, business, law, sports, media, weather, community, ageing and legacy, plus the non-money heart of relationships, reputation, skills and kindness), <strong>give money to others</strong> by cash, phone transfer, gift, family allowance, split bill, tip, charity and agreed loans — with confirm, anti-scam warning, daily limits and receipts — and <strong>context buttons, maximum six on screen</strong>, so hundreds of actions stay clean under your thumbs. Public naming carries the game name only. <a href="#locked-foundations">See everything locked in</a></p></div><span class="core-state">Locked · building</span></div>
-      <div class="core-row now"><span class="core-ver">Now</span><div><h3>Part 1 Heartland core completion</h3><p>Building now at maximum speed, all nine lanes together, until the core is complete and the QA gate passes. <a href="#progress">See build progress — 59% verified till Full Singapore complete</a></p></div><span class="core-state">Building now</span></div>
+      <div class="core-row"><span class="core-ver">v0.82</span><div><h3>🏠 Housing — buy from Part 1, Singapore rules</h3><p>No waiting for Toa Payoh: buy or rent in the unlocked Heartland from launch through the Housing app, HDB branches and agents; HDB Hub Toa Payoh opens with Part 2 Central for showflats, key collection and appeals. <strong>One HDB flat only</strong>, full BTO/resale eligibility, grants, MOP and quotas — and private homes may be multiple, with ABSD, SSD, LTV and TDSR exactly as Singapore. <a href="#housing">Check who can buy what</a></p></div><span class="core-state">Done internal</span></div>
+      <div class="core-row"><span class="core-ver">v0.84</span><div><h3>💼 Career income — real Singapore pay, no draggy wait</h3><p>Every career pays <strong>the same realistic income as real life Singapore</strong> at 💲1 = S$1 — Progressive Wage floors, the Local Qualifying Salary, overtime, allowances, CPF and itemised payslips — on a structure that never leaves you waiting bored: gig and hawker takings <strong>same game day</strong>, part-time <strong>weekly</strong>, full-time salary <strong>monthly on the last game day</strong>, bonus and AWS yearly where they apply. Foundations first: wage data, contract, roster, payroll, CPF, bank and progression wired as one economy. <a href="#career-income">See how you get paid</a></p></div><span class="core-state">Done internal</span></div>
+      <div class="core-row"><span class="core-ver">v0.85–0.89</span><div><h3>🔒 Locked all in — foundations, giving &amp; context buttons</h3><p>Everything discussed is locked into the core build: <strong>foundations and structures first</strong> (education, healthcare, family, business, law, sports, media, weather, community, ageing and legacy, plus the non-money heart of relationships, reputation, skills and kindness), <strong>give money to others</strong> by cash, phone transfer, gift, family allowance, split bill, tip, charity and agreed loans — with confirm, anti-scam warning, daily limits and receipts — and <strong>context buttons, maximum six on screen</strong>, so hundreds of actions stay clean under your thumbs. Public naming carries the game name only. <a href="#locked-foundations">See everything locked in</a></p></div><span class="core-state">Done internal</span></div>
+      <div class="core-row"><span class="core-ver">v0.90</span><div><h3>🚪 Context buttons + visiting, locks &amp; break-in freedom</h3><p>Knock / Ring / Message / Call at the door; owner allows or refuses by relationship, trust, time and mood; guest rules, lock tiers, share/revoke digital keys — and freedom to climb, pick or break in, with alarm, witness, CCTV, police, court and restitution. Crime is never rewarded clean. <a href="#visit-lock">How visiting works</a></p></div><span class="core-state">Done internal</span></div>
+      <div class="core-row"><span class="core-ver">v0.91–0.92</span><div><h3>✨ Quality, then ⚡ performance</h3><p>Quality asset pass, then performance pass with draw proxy cut a further 17% — faster <strong>and</strong> careful: no quality gate traded for speed.</p></div><span class="core-state">Done internal</span></div>
+      <div class="core-row"><span class="core-ver">v0.93–0.95</span><div><h3>🏛️ Interiors · 🚇 Transport · 💬 NPC</h3><p>9 enterable interiors, no fake doors; transport timetable, boarding and announcements; NPC dialogue, voice, navigation and memory.</p></div><span class="core-state">Done internal</span></div>
+      <div class="core-row"><span class="core-ver">v0.96–0.98</span><div><h3>🎬 Story · 🗺️ GIS · 🎧 Audio</h3><p>60 story chapters and 50 microstories; Part 1 exact GIS placement and streaming; full audio pass.</p></div><span class="core-state">Done internal</span></div>
+      <div class="core-row"><span class="core-ver">v0.99</span><div><h3>✅ QA — 12/12 gates</h3><p>All twelve internal QA gates passed. Device frame-rate proof, sculpted photoreal meshes, public server and final approval still stand before any launch.</p></div><span class="core-state">Done internal</span></div>
+      <div class="core-row now"><span class="core-ver">v1.00</span><div><h3>Core candidate — internal, no launch claim</h3><p><strong>1000% all-out focus:</strong> speed up with caution and care, high-quality standard on every lane. Verifying the core candidate now; launch still waits for every gate. <a href="#progress">See build progress — 59% verified till Full Singapore complete</a></p></div><span class="core-state">Verifying now</span></div>
     </div>
     <p class="core-gate"><strong>Where the extra speed goes:</strong> into completeness and quality — more of Singapore, deeper NPCs, seamless interiors, festivals — not into cutting corners. Build-complete can arrive earlier; launch still waits for the gate. <strong>The gate stays fixed:</strong> core complete first → full QA and game test → final approval → only then Part 1 Heartland launches. If a gate fails, the date moves — the standard does not.</p>
   </section>
@@ -2551,7 +2563,7 @@ Your name — say again. Auntie will not forget.</pre>
     <div class="timeline-snapshot" aria-label="Current development status">
       <span class="now-pill"><span class="blink-dot" aria-hidden="true"></span>Now · Current process</span>
       <b>Monday, 28 December 2026</b>
-      <span>Forget demo · Core complete first · Maximum speed — doubled, tripled and past triple, nine lanes at once · v0.75 real-face creator, v0.76 🪙 Gold, v0.77 🎼 music, v0.78 🎮 buttons &amp; map and v0.79 🏙️ vertical city, v0.80 💲 real Singapore pricing and v0.81 👕🦦 uniforms &amp; animals done internal · Part 1 Heartland core building now · Verified progress 59% (24 of 41) · Not launch-ready yet</span>
+      <span>Forget demo · Core complete first · Maximum speed — doubled, tripled and past triple, nine lanes at once · 1000% focus, cautious speed, high quality · v0.82–v0.99 done internal (foundations, phone, visiting/locks, quality, performance, interiors, transport, NPC, story, GIS, audio, QA 12/12) · v1.00 core candidate verifying internal · Verified progress 59% (24 of 41) · Not launch-ready yet</span>
     </div>
 
     <ol class="timeline-diagram">
@@ -2580,10 +2592,10 @@ Your name — say again. Auntie will not forget.</pre>
         <article class="timeline-card">
           <span class="current-badge"><span class="blink-dot" aria-hidden="true"></span>Current process — in progress now</span>
           <h3>Current build — <em>Part 1 Heartland core at maximum speed</em></h3>
-          <p><strong>Forget demo. Core complete first. Maximum speed.</strong> Speed went 1&times; &rarr; doubled &rarr; tripled &rarr; past triple: nine lanes — world, seamless interiors, systems, story and NPC soul, visuals, audio, multiplayer and voice, festivals, performance and QA — all moving at once, with QA overlapping building instead of blocking it. Done internal: v0.39–v0.44 foundation, v0.45–v0.60 core expansion, v0.61–v0.63 seamless world and polish, v0.64–v0.65 hero assets, v0.66–v0.67 LAN backend and festivals, v0.68–v0.69 Central Singapore and NPC character, v0.70 Parts 3–7, v0.71 QA and performance, v0.72 core deepening, v0.73 voices and routines, v0.74 device readiness, v0.75 real-face character creator, v0.76 🪙 Gold premium economy with packages and bundles, v0.77 🎼 adaptive music with suspense and mild horror, v0.78 🎮 buttons and map — one map at a time, clean thumbs, v0.79 🏙️ vertical city — exits, underground, rooftops and expressways, B2 to rooftop, v0.80 💲 real Singapore pricing — 💲1 = S$1, v0.81 👕🦦 uniforms &amp; animals. <a href="#core-first">See the maximum-speed ledger</a></p>
-          <p><strong>Building now — Part 1 Heartland core completion:</strong> all nine lanes together until the core is complete under the fixed QA gate. Verified progress stands at <strong>59% (24 of 41 tracked milestones)</strong> till Full Singapore complete, and <strong>75% (24 of 32)</strong> till Part 1 launch. <a href="#progress">See the progression alert and every milestone till completed</a></p>
+          <p><strong>Forget demo. Core complete first. Maximum speed.</strong> Speed went 1&times; &rarr; doubled &rarr; tripled &rarr; past triple: nine lanes — world, seamless interiors, systems, story and NPC soul, visuals, audio, multiplayer and voice, festivals, performance and QA — all moving at once, with QA overlapping building instead of blocking it. Done internal: v0.39–v0.44 foundation, v0.45–v0.60 core expansion, v0.61–v0.63 seamless world and polish, v0.64–v0.65 hero assets, v0.66–v0.67 LAN backend and festivals, v0.68–v0.69 Central Singapore and NPC character, v0.70 Parts 3–7, v0.71 QA and performance, v0.72 core deepening, v0.73 voices and routines, v0.74 device readiness, v0.75 real-face character creator, v0.76 🪙 Gold premium economy with packages and bundles, v0.77 🎼 adaptive music with suspense and mild horror, v0.78 🎮 buttons and map — one map at a time, clean thumbs, v0.79 🏙️ vertical city — exits, underground, rooftops and expressways, B2 to rooftop, v0.80 💲 real Singapore pricing — 💲1 = S$1, v0.81 👕🦦 uniforms &amp; animals, v0.82 housing, v0.84 career income, v0.85–v0.89 foundations + 16-app phone, v0.90 context buttons + visiting/locks/break-in, v0.91 quality, v0.92 performance, v0.93 interiors, v0.94 transport, v0.95 NPC, v0.96 story, v0.97 GIS, v0.98 audio, v0.99 QA 12/12. <a href="#core-first">See the maximum-speed ledger</a></p>
+          <p><strong>Verifying now — v1.00 core candidate (internal, no launch claim):</strong> 1000% focus, speed with caution, all nine lanes together under the fixed QA gate. Verified progress stands at <strong>59% (24 of 41 tracked milestones)</strong> till Full Singapore complete, and <strong>75% (24 of 32)</strong> till Part 1 launch. <a href="#progress">See the progression alert and every milestone till completed</a></p>
           <ul class="timeline-tags">
-            <li>No demo</li><li>Core complete first</li><li>2&times; &rarr; 3&times; &rarr; MAX</li><li>Nine parallel lanes</li><li>v0.81 done internal</li><li>Part 1 core building now</li><li>59% verified · 24 of 41</li><li>41% to go</li><li>QA gate fixed</li>
+            <li>No demo</li><li>Core complete first</li><li>2&times; &rarr; 3&times; &rarr; MAX</li><li>Nine parallel lanes</li><li>v0.99 QA 12/12 done internal</li><li>v1.00 core candidate verifying</li><li>59% verified · 24 of 41</li><li>41% to go</li><li>QA gate fixed</li>
           </ul>
         </article>
       </li>
@@ -8128,6 +8140,40 @@ Your name — say again. Auntie will not forget.</pre>
         <article class="timing-rule"><h5>Housing by Singapore&rsquo;s process</h5><p>Rent first, then ballot, resale or private purchase under full eligibility rules — <strong>one HDB flat per household</strong>, private homes multiple with cooling measures — from Part 1, without waiting for any single town to open. See <a href="#housing">the housing rules</a>.</p></article>
       </div>
 
+
+      <h4 id="phone-apps">Your phone, <em>16 apps, glass and gold</em></h4>
+      <p class="transport-note">One phone carries your whole Singapore life: <strong>contacts, transfer (8 methods, with confirmation, receipt and scam warning), jobs and payslip, housing, transport with 188 searchable places, news and council, education, health, family, business, sports, weather, community, legacy, creator tools and settings</strong> — designed glass-and-gold to match the world, never covering it.</p>
+
+      <h4 id="visit-lock">Visiting strangers, friends &amp; relatives — <em>locks, guests and break-in freedom</em></h4>
+      <p class="transport-note">Freedom and flexibility, with Singapore consequences. Try the door:</p>
+      <div class="fold-demo">
+        <h5>Who is at the door?</h5>
+        <p>Buttons at any door: <strong>Knock · Ring · Message · Call</strong>. Who answers — and how — depends on relationship, trust, time and mood.</p>
+        <div class="fold-choices" role="group" aria-label="Choose who is visiting">
+          <button type="button" data-visit="friend" aria-pressed="true">Friend / relative<small>Known and trusted</small></button>
+          <button type="button" data-visit="stranger" aria-pressed="false">Stranger<small>Unknown at the gate</small></button>
+          <button type="button" data-visit="appointment" aria-pressed="false">Delivery / agent / repair<small>By appointment</small></button>
+        </div>
+        <div class="fold-outcome" aria-live="polite">
+          <b id="visit-title">Allowed in — guest rules apply</b>
+          <p id="visit-text">Owner taps <strong>Allow</strong> and you enter as a guest: locked rooms and the safe stay locked, nothing is taken unless gifted, and the owner can ask you to leave or revoke your key anytime. Invitations and open house work the same way.</p>
+        </div>
+      </div>
+      <div class="career-grid">
+        <article class="career"><h5>🔑 Lock your house</h5><span class="career-time">Door · gate · window · room · safe · vehicle</span><p>Physical key, <strong>digital key you share and revoke</strong> (every share logged, with expiry for family, tenant or cleaner), PIN or fingerprint, auto-lock, alarm and CCTV, and lock tiers you upgrade. Better lock, harder entry.</p></article>
+        <article class="career"><h5>🪟 Break-in freedom</h5><span class="career-time">Climb · pick · break — at a price</span><p>Climb a window, balcony or roof; pick a lock with skill, time and noise; break a window or door and pay for the damage. Alarm, witnesses and CCTV become evidence: <strong>wanted, police chase, court, restitution</strong>. Quest, unique and newcomer-protected items can never be stolen, and crime is never rewarded clean.</p></article>
+        <article class="career"><h5>🚪 Context buttons at the door</h5><span class="career-time">Knock · Ring · Enter · Lock · Unlock · Climb</span><p>Plus Pick Lock, Break, Escape and Call — only the actions that fit where you stand, maximum six on screen, as locked in <a href="#buttons-map">Buttons &amp; map</a>.</p></article>
+        <article class="career"><h5>🛡️ Safe by design</h5><span class="career-time">Consent always respected</span><p>A refusal at the door is final. Suspicious behaviour can draw a neighbour or security call. Your home is your castle — and so is everyone else&rsquo;s.</p></article>
+      </div>
+
+      <h4 id="naming">Part, Chapter, Episode — <em>and the world beyond Temasek</em></h4>
+      <div class="timing-rules">
+        <article class="timing-rule"><h5>Part 1: Heartland</h5><p>A <strong>Part</strong> is a map region launch. Part 1 opens the Heartland; later Parts open Central, Heritage, East, North, West and the Islands until Singapore is whole.</p></article>
+        <article class="timing-rule"><h5>Chapter 1 · Episode 1</h5><p>A <strong>Chapter</strong> is a story chapter inside a Part; an <strong>Episode</strong> is a mission or story episode inside a Chapter. Region, story, mission — three clear levels, never confused.</p></article>
+        <article class="timing-rule"><h5>REBORN – [Country / Region]</h5><p>Future expansion keeps the same universe and core under a new name — <strong>REBORN – MALAYA</strong> as its own separate chapter with its own map, story and wallet, Thailand and beyond after. Singapore completes first; nothing merges or slows Temasek.</p></article>
+        <article class="timing-rule"><h5>1000% focus, high quality</h5><p>Speed up <strong>cautious and careful</strong>: batch by batch, tested before the next, honest gaps named, no demo and no launch claim until core, QA and final approval all pass. That standard is locked with everything else.</p></article>
+      </div>
+
       <p class="transport-source">How to read this section: everything above is locked design for the core build — foundations and structures first, built batch by batch and tested before each next batch, core complete before polish and launch. The game name stands alone in public naming and links. Live with pride. Rise as legend — and lift the kampong with you.</p>
     </div>
 
@@ -8632,7 +8678,7 @@ document.querySelectorAll('.careers .life-search').forEach(function (input) {
     one: '<b>1\u00d7 \u2014 single lane.</b> One thing built at a time, everything else waiting in a queue. That was Day 1, the first Heartland prototype. <strong>Too slow for a whole Singapore.</strong>',
     two: '<b>2\u00d7 \u2014 doubled.</b> World-building and core systems run side by side instead of in turns: placement, interiors, jobs, money and transport advancing together.',
     three: '<b>3\u00d7 \u2014 tripled.</b> Story, PBR visuals, spatial audio and QA join the parallel lanes. Versions land back to back \u2014 seamless interiors, hero assets, festivals, Central Singapore.',
-    max: '<b>MAX \u2014 building now.</b> All <strong>nine lanes run together</strong> and the next version starts before the previous one finishes testing, so QA overlaps building instead of blocking it. That is how the internal build reached <strong>v0.81 done, Part 1 Heartland core building</strong> on day two \u2014 and why the honest gaps (sculpted photoreal meshes, on-device frame-rate proof, public server) stay named instead of hidden.'
+    max: '<b>MAX \u2014 building now.</b> All <strong>nine lanes run together</strong> and the next version starts before the previous one finishes testing, so QA overlaps building instead of blocking it. That is how the internal build reached <strong>v0.99 QA 12/12 done, v1.00 core candidate verifying internal</strong> on day two \u2014 and why the honest gaps (sculpted photoreal meshes, on-device frame-rate proof, public server) stay named instead of hidden.'
   };
   buttons.forEach(function (button) {
     button.addEventListener('click', function () {
@@ -9454,6 +9500,26 @@ document.querySelectorAll('.careers .life-search').forEach(function (input) {
   ot.addEventListener('input', show);
   allow.addEventListener('input', show);
   show();
+})();
+
+// Visiting demo
+(function () {
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-visit]'));
+  var title = document.getElementById('visit-title');
+  var text = document.getElementById('visit-text');
+  if (!buttons.length || !title || !text) return;
+  var outcomes = {
+    friend: ['Allowed in \u2014 guest rules apply','Owner taps <strong>Allow</strong> and you enter as a guest: locked rooms and the safe stay locked, nothing is taken unless gifted, and the owner can ask you to leave or revoke your key anytime. Invitations and open house work the same way.'],
+    stranger: ['Talk at the door \u2014 or refused','A stranger may be spoken to at the gate only, refused outright, or watched by a neighbour or security if behaviour looks suspicious. <strong>Refusal is final</strong> \u2014 forcing entry is break-in, with alarm, CCTV and police consequences.'],
+    appointment: ['Verified, then allowed in','Delivery, agent viewing, landlord repair and open house run <strong>by appointment</strong>: identity and purpose confirmed at the door, entry logged, access limited to the rooms the job needs.']
+  };
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === button ? 'true' : 'false'); });
+      var o = outcomes[button.getAttribute('data-visit')];
+      title.textContent = o[0]; text.innerHTML = o[1];
+    });
+  });
 })();
 </script>
 </body>
